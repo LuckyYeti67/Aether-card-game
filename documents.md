@@ -70,9 +70,10 @@
 
 ### HP Zone (Health Points)
 - Your HP determines how many attacks you can survive
-- You start with **7 HP** at the beginning of the game
-- The top 7 cards of your deck form your HP Zone
+- You start with **8 HP** at the beginning of the game
+- The top 8 cards of your deck form your HP Zone
 - When you lose HP, reveal your right-most card and trigger its effect if it has the **Aether Surge** keyword
+- When you are the 4 life or less
 - **If you lose all HP, you lose the game**
 
 ### Graveyard
