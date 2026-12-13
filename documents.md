@@ -73,8 +73,8 @@
 - You start with **8 HP** at the beginning of the game
 - The top 8 cards of your deck form your HP Zone
 - When you lose HP, reveal your right-most card and trigger its effect if it has the **Aether Surge** keyword
-- When you are the 4 life or less
-- **If you lose all HP, you lose the game**
+- When you are the 4 life or less, you enter **Burst** mode, 
+- **If you lose all your HP, you lose the game**
 
 ### Graveyard
 - Where cards go when they are destroyed or discarded
@@ -101,6 +101,8 @@ There are **5 main types of cards**:
 ### 2. Spells
 - **Stats**: AP Cost, Aether
 - One of the 2 most common card types
+- Can be activated during either players turn.
+- To cast Spells, You must **Expel** your Aether instead of Tapping it.
 - Have effects that activate instantly
 - Can be used during either player's turn
 
